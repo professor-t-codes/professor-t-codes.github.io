@@ -1,0 +1,26 @@
+title: Professor T Codes
+description: Projects, experiments, and resources from Professor T Codes.
+permalink: ":title/"
+baseurl: ""
+url: "https://professor-t-codes.github.io"
+
+# Author settings
+author: Professor T Codes
+about-author: Educator, developer, and maker of software projects for learning and play.
+social-github: professor-t-codes
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jemoji
+
+paginate: 8
+paginate_path: "/page/:num"
+
+exclude:
+  - node_modules
+  - gulpfile.js
+  - package.json
+  - yarn.lock

@@ -2,6 +2,7 @@
 layout: post
 title: "Spades Scorecard"
 img: spades-scorecard-preview.png
+website_url: https://spades-scorecard.pages.dev/
 date: 2026-12-01 09:00:00 -0500
 ---
 

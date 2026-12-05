@@ -23,6 +23,16 @@ layout: main
 </section>
 {% endif %}
 
+{% assign has_remaining_projects = false %}
+{% for post in paginator.posts %}
+  {% unless post.featured %}
+    {% assign has_remaining_projects = true %}
+  {% endunless %}
+{% endfor %}
+{% if has_remaining_projects %}
+<h2 class="projects-heading">Projects</h2>
+{% endif %}
+
 {% for post in paginator.posts %}
 {% unless post.featured %}
   {% if post.featured %}

@@ -88,7 +88,7 @@ body { min-height: 100vh; }
   display: block;
   margin: 0 0 .55rem .2rem;
   color: #63b6ff;
-  font: 700 11px/1.4 'Lato', sans-serif;
+  font: 700 clamp(26px, 3vw, 36px)/1.2 'PT Serif', serif;
   letter-spacing: .16em;
   text-transform: uppercase;
 }
@@ -123,6 +123,12 @@ body { min-height: 100vh; }
 
 .featured-project > .post .post-title a {
   font-size: clamp(26px, 3vw, 36px);
+}
+
+.projects-heading {
+  margin: 0 0 1rem;
+  color: var(--portfolio-text);
+  font: 700 clamp(26px, 3vw, 36px)/1.2 'PT Serif', serif;
 }
 
 .portfolio-intro {

@@ -25,6 +25,29 @@ layout: main
 
 {% for post in paginator.posts %}
 {% unless post.featured %}
+  {% if post.featured %}
+    {% assign featured_post = post %}
+  {% endif %}
+{% endfor %}
+
+{% if featured_post %}
+<section class="featured-project" aria-labelledby="featured-project-title">
+  <span class="featured-label">Featured project</span>
+  <article class="post{% unless featured_post.img %} post-no-thumbnail{% endunless %}">
+    {% if featured_post.img %}
+      <a class="post-thumbnail" style="background-image: url({{ "/assets/img/" | prepend: site.baseurl | append: featured_post.img }})" href="{{ featured_post.website_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ featured_post.title }} website"></a>
+    {% endif %}
+    <div class="post-content">
+      <h2 class="post-title" id="featured-project-title"><a href="{{ featured_post.url | prepend: site.baseurl }}">{{ featured_post.title }}</a></h2>
+      <p>{{ featured_post.excerpt | strip_html | strip_newlines | truncatewords: 15 }}</p>
+      <span class="post-date">{{ featured_post.date | date: '%b %d %Y' }}</span>
+    </div>
+  </article>
+</section>
+{% endif %}
+
+{% for post in paginator.posts %}
+{% unless post.featured %}
 <article class="post{% unless post.img %} post-no-thumbnail{% endunless %}">
   {% if post.img %}
     <a class="post-thumbnail" style="background-image: url({{"/assets/img/" | prepend: site.baseurl | append : post.img}})" href="{{post.website_url}}" target="_blank" rel="noopener noreferrer" aria-label="Open {{post.title}} website"></a>
@@ -36,6 +59,7 @@ layout: main
     <span class="post-date">{{post.date | date: '%b %d %Y'}}</span>
   </div>
 </article>
+{% endunless %}
 {% endunless %}
 {% endfor %}
 

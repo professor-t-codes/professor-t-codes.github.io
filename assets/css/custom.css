@@ -88,8 +88,8 @@ body { min-height: 100vh; }
   display: block;
   margin: 0 0 .8rem .2rem;
   color: #63b6ff;
-  font: 700 clamp(26px, 3vw, 36px)/1.2 'PT Serif', serif;
-  letter-spacing: .16em;
+  font: 700 24px/1.2 'PT Serif', serif;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 
@@ -111,10 +111,13 @@ body { min-height: 100vh; }
 }
 
 .projects-heading {
+  box-sizing: border-box;
+  width: 100%;
+  flex: 0 0 100%;
   margin: 0 0 1rem;
   color: #63b6ff;
-  font: 700 clamp(26px, 3vw, 36px)/1.2 'PT Serif', serif;
-  letter-spacing: .16em;
+  font: 700 24px/1.2 'PT Serif', serif;
+  letter-spacing: normal;
   text-transform: uppercase;
 }
 

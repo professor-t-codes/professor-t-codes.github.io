@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Spades Rules Shuffle"
-img: spades-rules.png
+img: spades-rules-shuffle-wordmark.svg
 website_url: https://spades-rules.professort.workers.dev/
 date: 2026-12-05 09:00:00 -0500
 ---

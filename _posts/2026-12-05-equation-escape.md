@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Equation Escape"
-img: equation-escape.png
+img: equation-escape-wordmark-1800.png
 website_url: https://equation-escape.professort.workers.dev/
 date: 2026-12-05 09:00:00 -0500
 ---

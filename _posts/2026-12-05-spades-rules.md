@@ -3,7 +3,7 @@ layout: post
 title: "Spades Rules Shuffle"
 img: spades-rules-icon.png
 website_url: https://spades-rules.professort.workers.dev/
-date: 2026-12-05 09:00:00 -0500
+date: 2026-12-01 09:00:00 -0500
 ---
 
 A clear, approachable guide to the rules, bidding, and play of Spades.

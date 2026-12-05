@@ -93,7 +93,6 @@ body { min-height: 100vh; }
   text-transform: uppercase;
 }
 
-/* Keep the featured card at least as large as every standard project card. */
 .featured-project > .post {
   min-height: 13rem;
   margin-bottom: 0;

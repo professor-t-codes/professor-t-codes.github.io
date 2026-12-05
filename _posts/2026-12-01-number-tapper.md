@@ -3,7 +3,7 @@ layout: post
 title: "Number Tapper"
 img: number-tapper-logo.png
 website_url: https://number-tapper.professort.workers.dev/
-date: 2026-12-01 09:00:00 -0500
+date: 2026-11-30 09:00:00 -0500
 ---
 
 A quick number-tapping game built for fast rounds and focused play.

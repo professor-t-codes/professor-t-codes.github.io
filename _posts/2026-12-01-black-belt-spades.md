@@ -3,6 +3,7 @@ layout: post
 title: "Black Belt Spades"
 img: black-belt-spades-hero.png
 website_url: https://black-belt-spades.pages.dev/
+featured: true
 date: 2026-07-04 09:00:00 -0400
 ---
 

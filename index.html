@@ -1,27 +1,30 @@
 ---
 layout: main
 ---
-{% assign featured_post = nil %}
+{% assign has_featured_projects = false %}
 {% for post in paginator.posts %}
   {% if post.featured %}
-    {% assign featured_post = post %}
-    {% break %}
+    {% assign has_featured_projects = true %}
   {% endif %}
 {% endfor %}
 
-{% if featured_post %}
-<section class="featured-project" aria-labelledby="featured-project-title">
-  <span class="featured-label">Featured project</span>
+{% if has_featured_projects %}
+<section class="featured-project" aria-labelledby="featured-projects-heading">
+  <h2 class="featured-label" id="featured-projects-heading">Featured Projects</h2>
+  {% for featured_post in paginator.posts %}
+    {% if featured_post.featured %}
   <article class="post{% unless featured_post.img %} post-no-thumbnail{% endunless %}">
     {% if featured_post.img %}
       <a class="post-thumbnail" style="background-image: url({{ "/assets/img/" | prepend: site.baseurl | append: featured_post.img }})" href="{{ featured_post.website_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ featured_post.title }} website"></a>
     {% endif %}
     <div class="post-content">
-      <h2 class="post-title" id="featured-project-title"><a href="{{ featured_post.url | prepend: site.baseurl }}">{{ featured_post.title }}</a></h2>
+      <h2 class="post-title"><a href="{{ featured_post.url | prepend: site.baseurl }}">{{ featured_post.title }}</a></h2>
       <p>{{ featured_post.excerpt | strip_html | strip_newlines | truncatewords: 15 }}</p>
       <span class="post-date">{{ featured_post.date | date: '%b %d %Y' }}</span>
     </div>
   </article>
+    {% endif %}
+  {% endfor %}
 </section>
 {% endif %}
 

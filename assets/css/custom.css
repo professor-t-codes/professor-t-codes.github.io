@@ -93,6 +93,38 @@ body { min-height: 100vh; }
   text-transform: uppercase;
 }
 
+.featured-project {
+  width: 100%;
+  margin-bottom: 1.25rem;
+}
+
+.featured-label {
+  display: block;
+  margin: 0 0 .8rem .2rem;
+  color: #edf6ff;
+  font: 700 clamp(22px, 2.4vw, 30px)/1.2 'PT Serif', serif;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+}
+
+/* Keep the featured card at least as large as every standard project card. */
+.featured-project > .post {
+  min-height: 13rem;
+  margin-bottom: 0;
+}
+
+.featured-project > .post .post-thumbnail {
+  min-height: 13rem;
+}
+
+.featured-project > .post .post-content {
+  padding: 1.35rem;
+}
+
+.featured-project > .post .post-title a {
+  font-size: clamp(26px, 3vw, 36px);
+}
+
 .portfolio-intro {
   width: 100%;
   min-height: min(76vh, 720px);
@@ -173,6 +205,9 @@ body { min-height: 100vh; }
 @media (max-width: 768px) {
   .sidebar { border-right: 0; border-bottom: 1px solid #1c2a3c; }
   .author-mark { width: 72px; height: 72px; margin-bottom: 12px; }
+  .featured-project > .post { min-height: 11rem; }
+  .featured-project > .post .post-thumbnail { min-height: 11rem; }
+  .featured-project > .post .post-content { padding: 1rem; }
   .portfolio-intro { min-height: 60vh; padding: 42px 26px; }
   .portfolio-intro p { font-size: 15px; }
 }

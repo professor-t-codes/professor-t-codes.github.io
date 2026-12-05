@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Tournament Dashboard"
-img: tournament-dashboard.png
+img: tournament-dashboard-logo.png
 website_url: https://tournament-dashboard.professort.workers.dev/
-date: 2026-12-05 09:00:00 -0500
+date: 2026-11-13 09:00:00 -0500
 ---
 
 A dashboard for organizing Spades tournaments and keeping track of match progress.

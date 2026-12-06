@@ -59,18 +59,21 @@
     a {
       display: inline-block;
       text-decoration: none;
-      background-color: $lightgray;
-      border: 1px solid $gray;
-      padding: 5px 10px;
+      background-color: #168bff;
+      border: 1px solid #168bff;
+      border-radius: 3px;
+      padding: 13px 17px;
       margin-left: 5px;
-      color: $dark-blue;
-      font-size: 12px;
-      transition: background-color .3s;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      transition: background .2s, transform .2s;
       &:first-child {
         margin-left: 0;
       }
       &:hover {
-        background-color: $gray;
+        background-color: #0877e2;
+        transform: translateY(-2px);
       }
     }
   }

@@ -2,7 +2,7 @@
 layout: main
 ---
 {% assign has_featured_projects = false %}
-{% for post in paginator.posts %}
+{% for post in site.posts %}
   {% if post.featured %}
     {% assign has_featured_projects = true %}
   {% endif %}
@@ -11,7 +11,7 @@ layout: main
 {% if has_featured_projects %}
 <section class="featured-project" aria-labelledby="featured-projects-heading">
   <h2 class="featured-label" id="featured-projects-heading">Featured Projects</h2>
-  {% for featured_post in paginator.posts %}
+  {% for featured_post in site.posts %}
     {% if featured_post.featured %}
   <article class="post{% unless featured_post.img %} post-no-thumbnail{% endunless %}">
     {% if featured_post.img %}
